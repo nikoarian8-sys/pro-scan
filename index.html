@@ -88,6 +88,13 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;p
 .toast.tok{background:#127a46}.toast.tbad{background:#c8371d}.toast .ti{font-size:46px;line-height:1;font-weight:800}.toast .tx{margin-top:8px;font-weight:700;font-size:16px;line-height:1.35}
 @media(prefers-reduced-motion:no-preference){.toast:not([hidden]){animation:pop .18s ease-out}@keyframes pop{from{transform:translate(-50%,-50%) scale(.85);opacity:0}}}
 .dst{margin-top:10px;padding:10px;border:2px solid var(--out);border-radius:10px}.dchips{display:flex;flex-wrap:wrap;gap:6px}.dchips button{min-height:40px;padding:6px 12px;font-size:14px}.dchips button.on{background:var(--out);color:#fff;border-color:var(--out)}
+.cbl .opt{margin-top:4px}input.okv{border-color:var(--in);box-shadow:inset 0 0 0 1px var(--in)}
+.picked{border:2px solid var(--in);background:light-dark(#e6f6ed,#10291d);border-radius:10px;padding:10px 12px;display:grid;gap:2px}.picked .pk{font:800 12px system-ui;color:var(--in);letter-spacing:.04em}
+.locpick select{font-weight:700;border:2px solid var(--ink)}
+.crA{margin-top:10px;border:2px solid var(--ink);border-radius:4px;padding:8px;display:grid;gap:6px}.crA>b{font-size:13px;text-align:center;letter-spacing:.04em}
+.crBtn{position:relative;overflow:hidden;min-height:58px;font-size:16px;font-weight:600}.crBtn i{position:absolute;inset:0 auto 0 0;background:var(--fill)}.crBtn span{position:relative}
+.xchips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:8px}.xchips button{min-height:38px;padding:6px 10px;font-size:13px}
+.btnl{display:inline-flex;align-items:center;justify-content:center;font:700 15px system-ui;min-height:44px;padding:10px 16px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none}
 .prow{cursor:pointer}.car{display:inline-block;width:1em;color:var(--mute)}tr.sub>td{background:var(--bg);padding:6px}.bx{font-size:12.5px}.bx .nw{white-space:nowrap}.bx th,.bx td{padding:4px 5px}
 .chk{display:flex;gap:8px;align-items:center;font-weight:400;font-size:14px;color:var(--ink);padding:4px 0}.chk input{width:22px;height:22px;min-height:0;flex:none}
 .bl{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}.bl button{flex:none;min-height:38px;padding:6px 10px;font-size:13px}details.card summary{cursor:pointer}
@@ -99,9 +106,15 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;p
 @media print{html,body{background:#fff!important}body>*:not(#print){display:none!important}#print{display:block;color:#000;font-family:Arial,sans-serif}
   #print .g{display:grid;grid-template-columns:1fr 1fr;gap:6mm}#print .l{display:flex;gap:4mm;align-items:center;border:1px solid #000;padding:4mm;break-inside:avoid}
   #print .l svg{width:36mm;height:36mm}#print .b{font-size:30pt;font-weight:800;line-height:1}#print .lv{font-size:16pt;font-weight:700}#print .c{font-size:8pt;color:#555}
-  #print .idl{display:flex;align-items:center;gap:2mm;overflow:hidden}#print .idl b{display:block;font-size:12pt}#print .idl span{display:block;font-size:7pt}
-  #print .idl.roll{width:50mm;height:30mm;padding:2mm;break-after:page}#print .idl.roll svg{width:25mm;height:25mm;flex:none}
-  #print .ida4{display:grid;grid-template-columns:repeat(3,70mm);grid-template-rows:repeat(8,37mm);width:210mm;height:296mm;margin-top:.5mm;break-after:page;overflow:hidden}#print .ida4 .idl{padding:3mm 4mm;height:37mm}#print .ida4 svg{width:29mm;height:29mm;flex:none}#print .ida4 b{font-size:12pt}#print .idl .tx{display:grid;gap:.6mm;min-width:0}#print .idl em{font-style:normal;font-weight:700;font-size:8pt;line-height:1.15;max-height:9.5mm;overflow:hidden}#print .idl i{font-style:normal;font-size:9pt;font-weight:700}#print .idl.roll em{font-size:6.5pt;max-height:6mm}#print .idl.roll i{font-size:7pt}#print .bcard{display:flex;gap:10mm;align-items:flex-start;border:2px solid #000;padding:10mm}#print .bcard svg{width:70mm;height:70mm;flex:none}#print .bcard>div{min-width:0;flex:1}
+  #print .idl{display:flex;flex-direction:column;overflow:hidden;color:#000}
+  #print .idl .nm{font-style:normal;font-weight:700;font-size:8pt;line-height:1.15;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;flex:none;margin-bottom:1mm;overflow-wrap:anywhere}
+  #print .idl .bd{display:flex;align-items:center;gap:2.5mm;flex:1;min-height:0}#print .idl svg{flex:none;display:block}
+  #print .idl .tx{display:flex;flex-direction:column;gap:.7mm;min-width:0;overflow:hidden}
+  #print .idl .tx b{font-size:13pt;line-height:1;white-space:nowrap}#print .idl .tx span{font-size:7pt;line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  #print .idl .tx i{font-style:normal;font-weight:700;font-size:10pt;margin-top:1.2mm;white-space:nowrap}
+  #print .idl.roll{width:50mm;height:30mm;padding:1.5mm 2mm;break-after:page}#print .idl.roll .nm{font-size:6.5pt;margin-bottom:.6mm}#print .idl.roll svg{width:19mm;height:19mm}
+  #print .idl.roll .tx b{font-size:10pt}#print .idl.roll .tx span{font-size:6pt}#print .idl.roll .tx i{font-size:8pt;margin-top:.6mm}
+  #print .ida4{display:grid;grid-template-columns:repeat(3,70mm);grid-template-rows:repeat(8,37mm);width:210mm;height:296mm;margin-top:.5mm;break-after:page;overflow:hidden}#print .ida4 .idl{width:70mm;height:37mm;padding:2.5mm 3.5mm}#print .ida4 .idl svg{width:23mm;height:23mm}#print .bcard{display:flex;gap:10mm;align-items:flex-start;border:2px solid #000;padding:10mm}#print .bcard svg{width:70mm;height:70mm;flex:none}#print .bcard>div{min-width:0;flex:1}
   #print .tally{font-family:Arial,Helvetica,sans-serif;color:#000;font-size:10pt}
   #print .tally .th{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;margin-bottom:4mm}
   #print .tally .co{font-size:11pt;font-weight:400;letter-spacing:.02em;display:flex;align-items:center;gap:3mm}
@@ -119,7 +132,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;p
 </style>
 </head>
 <body>
-<header><h1><b>PRO</b>Cold Room <small class="ver">v15 · 28 Nov</small></h1><button id="sync" type="button">…</button></header>
+<header><h1><b>PRO</b>Cold Room <small class="ver">v16 · 30 Nov</small></h1><button id="sync" type="button">…</button></header>
 <nav><div>
 <button data-t="scan" aria-selected="true">Scan</button><button data-t="room">Cold room</button><button data-t="log">Log</button><button data-t="labels" data-lbl>Labels</button><button data-t="set">Settings</button>
 </div></nav>
@@ -127,11 +140,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;p
 <section id="v-scan">
   <div class="card">
     <div class="seg" id="mode"><button data-m="IN" aria-pressed="true">IN</button><button data-m="OUT" aria-pressed="false">OUT</button><button data-m="MOVE" aria-pressed="false">MOVE</button></div>
-    <div class="row" style="margin-top:10px">
-      <label style="flex:1 1 150px" id="locWrap"><span id="locLbl">Location</span><select id="loc"></select></label>
-      <label style="flex:1 1 150px" id="toWrap" hidden>Move to<select id="to"></select></label>
-    </div>
-    <div class="small" id="outHint" hidden style="margin-top:8px">Scan the box: its location is taken from stock. Choose the destination on the next screen.</div>
+    <div class="small" id="modeHint" style="margin-top:8px"></div>
     <div class="small" id="rcvInfo" style="margin-top:8px"></div>
   </div>
   <div class="card">
@@ -171,7 +180,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;p
     <div class="form" style="margin-top:8px">
       <label>Nomor<input id="tNo" placeholder="WH/IN/00978"></label>
       <label>No SJ<input id="tSJ" placeholder="438"></label>
-      <label>Supplier<input id="tSup" placeholder="PT Raska Anugerah Utama"></label>
+      <label>Supplier (from Supplier Master)<input id="tSup" autocomplete="off" placeholder="type to search, e.g. raska"></label>
       <label>Dari<input id="tDari" value="Supplier"></label>
       <label>Untuk<input id="tUntuk" value="Masuk Gudang (Stock)"></label>
       <label>Tanggal<input id="tTgl" type="date"></label>
@@ -183,7 +192,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;p
     <p class="small">Set up the product before it arrives. Box labels come out with the product already on them, so at unloading staff only type the weight.</p>
     <div id="bp"></div>
     <div class="form" style="margin-top:10px">
-      <label>Supplier / brand<input id="bSup" placeholder="e.g. Swift, Black Gold"></label>
+      <label>Supplier (from Supplier Master)<input id="bSup" autocomplete="off" placeholder="type to search, e.g. hijrah"></label>
       <label>Supplier batch / lot code<input id="bCode" placeholder="e.g. I16YSH25"></label>
       <label>Container / PO ref<input id="bRef" placeholder="e.g. TGHU 123456 / PO-0451"></label>
       <label>Production date<input id="bProd" type="date"></label>
@@ -219,6 +228,10 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;p
   </div>
   <div class="card" id="setupCard"><b>Set up another phone</b><p class="small">On a connected phone tap <b>Show setup QR</b>. On the new phone tap <b>Scan setup QR</b> and point at it. Keep it private: it contains the token.</p>
     <div class="row"><button type="button" class="pri" id="scanCfg">Scan setup QR</button><span data-admin style="display:contents"><select id="cfgRole" style="width:auto;flex:1 1 150px"><option value="staff">for Staff (scan only)</option><option value="sub">for Sub-admin (scan + print labels)</option></select><button type="button" id="showCfg">Show setup QR</button></span></div><div id="cfgQr" style="margin-top:10px"></div></div>
+  <div class="card" data-admin id="accCard"><b>Personal login links</b> <span class="small">(laptop / desktop / new phone)</span>
+    <p class="small">Creates a one-time link for one person. They open it on their computer or phone and are logged in with their <b>own</b> key: your main token is never shown. The link works once and expires after 7 days. You can switch off a person's access here any time.</p>
+    <div class="row"><label style="flex:2 1 160px">Person<input id="acName" placeholder="e.g. Pandu"></label><label style="flex:1 1 190px">Access<select id="acRole"><option value="sub">Sub-admin: scan, labels, tally</option><option value="staff">Staff: scan only</option></select></label><button type="button" class="pri" id="acMake">Create login link</button></div>
+    <div id="acOut"></div><div id="acList" style="margin-top:10px"></div></div>
   <div class="card small" id="info"></div>
 </section>
 </main>
@@ -232,9 +245,10 @@ const ls={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{retur
 const LVN={B:'Bawah',T:'Tengah',A:'Atas'};
 const S={cfg:ls.get('pro.cfg',{}),queue:ls.get('pro.queue',[]),pq:ls.get('pro.pq',[]),master:ls.get('pro.master',{products:[],lots:[],locations:[],items:[],room:{}}),server:ls.get('pro.moves',[]),
   lastSync:ls.get('pro.last',0),mode:'IN',session:[],sel:null,syncing:false,err:'',rcv:ls.get('pro.rcv',{sku:'',prod:'',exp:'',lot:''}),ids:ls.get('pro.ids',[])};
+S.loc=ls.get('pro.loc','');S.to=ls.get('pro.to','');
 const LOCS=()=>(S.master.locations||[]).map(l=>String(l.code));
 const base=c=>String(c).split('-')[0];
-const locName=c=>{const m=String(c).match(/^([A-Z])(\d+)-([BTA])$/);return m?`${m[1]}${m[2]} · ${LVN[m[3]]}`:String(c)};
+const locName=c=>{if(String(c)==='CR')return'CR · Cold Room';const m=String(c).match(/^([A-Z])(\d+)-([BTA])$/);return m?`${m[1]}${m[2]} · ${LVN[m[3]]}`:String(c)};
 const prodMap=()=>{const m={};S.master.products.forEach(p=>m[String(p.gtin)]=p.name);return m};
 const skuOf=g=>{const p=S.master.products.find(x=>String(x.gtin)===String(g));return p?String(p.sku||''):''};
 const itemOf=s=>(S.master.items||[]).find(x=>x.sku===s);
@@ -313,7 +327,8 @@ async function trySync(){
     }
     const g=await(await fetch(S.cfg.url+'?t='+encodeURIComponent(S.cfg.token))).json();
     if(!g.ok)throw new Error(g.error||'rejected');
-    S.master={products:g.products||[],lots:g.lots||[],locations:g.locations||[],items:g.items||[],room:g.room||{},batches:g.batches||[],tallies:g.tallies||[]};S.server=g.moves||[];
+    S.master={products:g.products||[],lots:g.lots||[],locations:g.locations||[],items:g.items||[],room:g.room||{},batches:g.batches||[],tallies:g.tallies||[],customers:g.customers||[],suppliers:g.suppliers||[]};S.server=g.moves||[];
+    if(S.cfg.personal&&g.role&&g.role!==S.cfg.role){S.cfg.role=g.role;ls.set('pro.cfg',S.cfg);renderRole()}
     ls.set('pro.master',S.master);ls.set('pro.moves',S.server);S.lastSync=Date.now();ls.set('pro.last',S.lastSync);
     fillLocs();renderAll();
     if(S.queue.length)setTimeout(trySync,500);
@@ -323,26 +338,56 @@ async function trySync(){
 function renderSync(){const b=$('#sync'),n=S.queue.length+S.pq.length;
   b.className=!S.cfg.url?'bad':n?'wait':'';
   b.textContent=!S.cfg.url?'Set up connection':S.syncing?'Syncing…':n?`${n} waiting · ${navigator.onLine?'tap to sync':'offline'}`:`Synced ${S.lastSync?new Date(S.lastSync).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'}):'–'}`;
-  if(S.err&&n)b.textContent=`${n} waiting · retry`}
+  if(S.err&&n)b.textContent=`${n} waiting · retry`;
+  if(S.err==='bad token'){b.className='bad';b.textContent=(n?n+' waiting · ':'')+'Login not valid'}}
 $('#sync').onclick=()=>S.cfg.url?trySync():tab('set');
 addEventListener('online',trySync);setInterval(trySync,30000);addEventListener('offline',renderSync);
 
 /* ---------- OUT destination ---------- */
-const DESTS=['Customer','Production','CR → KR','KR → CR','Bandung'];
-let dest=ls.get('pro.dest',{d:'',ref:''});
-const destHtml=()=>`<div class="dst"><div class="small" style="margin-bottom:4px"><b>Destination</b> (required)</div><div class="dchips">${DESTS.map(d=>`<button type="button" data-d="${esc(d)}" class="${dest.d===d?'on':''}">${esc(d)}</button>`).join('')}</div>
-  <label style="margin-top:6px">Customer / order / note (optional)<input id="dRef" value="${esc(dest.ref)}" placeholder="e.g. RM Sederhana · SO-1234"></label></div>`;
-function bindDest(onChange){const w=res.querySelector('.dst');if(!w)return;w.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{dest.d=b.dataset.d;ls.set('pro.dest',dest);w.querySelectorAll('[data-d]').forEach(x=>x.classList.toggle('on',x===b));onChange&&onChange()});
-  $('#dRef').oninput=()=>{dest.ref=$('#dRef').value;ls.set('pro.dest',dest)};onChange&&onChange()}
-const destOk=()=>!!dest.d;
-const destFields=()=>({dest:dest.d,dest_ref:($('#dRef')?.value||dest.ref||'').trim()});
+/* CR <-> KR is now a MOVE (CR is a location), so OUT is only for stock leaving Nambo */
+const DESTS=['Customer','Production','Bandung'];
+let dest=ls.get('pro.dest',{d:'',ref:''});if(!DESTS.includes(dest.d))dest.d='';
+const destInner=()=>`<div class="small" style="margin-bottom:4px"><b>Destination</b> (required)</div><div class="dchips">${DESTS.map(d=>`<button type="button" data-d="${esc(d)}" class="${dest.d===d?'on':''}">${esc(d)}</button>`).join('')}</div>
+  ${dest.d==='Customer'?`<label style="margin-top:8px">Customer (from Customer Master)<input id="dCust" autocomplete="off" value="${esc(dest.cname||'')}" placeholder="${custList().length?'type to search, e.g. laukita':'list not loaded yet: type the name'}"></label>`:''}
+  <label style="margin-top:6px">${dest.d==='Customer'?'Order no / note (optional)':'Note (optional)'}<input id="dRef" value="${esc(dest.ref||'')}" placeholder="${dest.d==='Customer'?'e.g. SO-1234':'e.g. production run'}"></label>`;
+const destHtml=()=>`<div class="dst">${destInner()}</div>`;
+function bindDest(onChange){const w=res.querySelector('.dst');if(!w)return;
+  const bind=()=>{w.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{if(dest.d!==b.dataset.d){dest.d=b.dataset.d;ls.set('pro.dest',dest);w.innerHTML=destInner();bind()}else onChange&&onChange()});
+    $('#dRef').oninput=()=>{dest.ref=$('#dRef').value;ls.set('pro.dest',dest)};
+    const ci=$('#dCust');if(ci){const c=combo(ci,custList,{fmt:x=>`<b>${esc(x.name)}</b><span class="small"> ${esc(x.id)}</span>`,onPick:x=>{dest.cid=x?x.id:'';dest.cname=x?x.name:ci.value.trim();ls.set('pro.dest',dest);onChange&&onChange()}});
+      if(dest.cid&&!ci.dataset.ok){dest.cid='';ls.set('pro.dest',dest)}}
+    onChange&&onChange()};
+  bind()}
+const destOk=()=>!!dest.d&&(dest.d!=='Customer'||!!dest.cid||(!custList().length&&!!String(dest.cname||'').trim()));
+const destTxt=()=>dest.d==='Customer'&&dest.cname?dest.cname:dest.d;
+const destFields=()=>({dest:dest.d,dest_ref:[dest.d==='Customer'?dest.cname:'',String($('#dRef')?.value??dest.ref??'').trim()].filter(Boolean).join(' · '),cust_id:dest.d==='Customer'?dest.cid||'':''});
 
 /* ---------- product picker (shared) ---------- */
-function picker(id,cur,onPick){return{html:`<div id="${id}" ${cur?'hidden':''} style="margin-top:10px"><label>Search PRO product<input class="pq" autocomplete="off" placeholder="type e.g. neck bone, liver, meltique"></label><div class="pres"></div></div>`,
+function picker(id,cur,onPick){let has=!!cur;return{get html(){return`<div id="${id}" ${has?'hidden':''} style="margin-top:10px"><label>Search PRO product<input class="pq" autocomplete="off" placeholder="type e.g. neck bone, liver, meltique"></label><div class="pres"></div></div>`},
   bind(){const w=$('#'+id);if(!w)return;const q=w.querySelector('.pq'),r=w.querySelector('.pres');
     q.oninput=()=>{const R=searchItems(q.value);r.innerHTML=R.map(i=>`<button type="button" class="opt" data-s="${esc(i.sku)}"><b>${esc(i.name)}</b><span class="small"> ${esc(i.sku)} · ${esc(i.unit||'')}</span></button>`).join('')||(q.value?'<p class="small">No match. Try fewer words.</p>':'')};
-    r.onclick=e=>{const o=e.target.closest('[data-s]');if(o){w.hidden=true;onPick(o.dataset.s)}}},
+    r.onclick=e=>{const o=e.target.closest('[data-s]');if(o){has=true;w.hidden=true;onPick(o.dataset.s)}}},
   open(){const w=$('#'+id);w.hidden=false;w.querySelector('.pq').focus()}}}
+
+/* ---------- search-select from a master list (customers, suppliers) ---------- */
+function combo(inp,list,o={}){const fmt=o.fmt||(x=>esc(x.name));
+  const box=document.createElement('div');box.className='cbl';(inp.closest('label')||inp).after(box);
+  const find=q=>{const w=q.toLowerCase().split(/\s+/).filter(Boolean);return w.length?list().filter(x=>{const t=(x.name+' '+(x.id||'')).toLowerCase();return w.every(y=>t.includes(y))}).slice(0,o.limit||8):[]};
+  const exact=v=>list().find(x=>x.name.toLowerCase()===String(v||'').trim().toLowerCase());
+  inp.dataset.ok=exact(inp.value)?'1':'';inp.classList.toggle('okv',!!inp.dataset.ok);
+  inp.oninput=()=>{const ex=exact(inp.value);inp.dataset.ok=ex?'1':'';inp.classList.toggle('okv',!!ex);const R=find(inp.value);box._R=R;
+    box.innerHTML=R.map((x,i)=>`<button type="button" class="opt" data-i="${i}">${fmt(x)}</button>`).join('')||(inp.value.trim()&&list().length?'<p class="small">Not in the master list. Check the spelling, or ask admin to add it to the master file.</p>':'');o.onPick&&o.onPick(ex||null)};
+  box.onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;const x=box._R[+b.dataset.i];inp.value=x.name;inp.dataset.ok='1';inp.classList.add('okv');box.innerHTML='';o.onPick&&o.onPick(x)};
+  return{set(v){const ex=exact(v);inp.value=ex?ex.name:(v||'');inp.dataset.ok=ex?'1':'';inp.classList.toggle('okv',!!ex);box.innerHTML=''},
+    ok:()=>!list().length||inp.dataset.ok==='1'||(!!o.optional&&!inp.value.trim()),clear(){inp.value='';inp.dataset.ok='';inp.classList.remove('okv');box.innerHTML=''}}}
+const supList=()=>S.master.suppliers||[],custList=()=>S.master.customers||[];
+
+/* ---------- location select inside the confirm card ---------- */
+let LOCOPTS='';
+function setLoc(k,v){S[k]=v;ls.set(k==='to'?'pro.to':'pro.loc',v)}
+function locSel(id,k,label){const v=S[k]&&LOCS().includes(S[k])?S[k]:'';
+  return`<label class="locpick" style="margin-top:10px">${label}<select id="${id}"><option value="">Choose location…</option>${v?LOCOPTS.replace(`value="${esc(v)}"`,`value="${esc(v)}" selected`):LOCOPTS}</select></label>`}
+function bindLoc(id,k,cb){const el=$('#'+id);if(!el)return;el.onchange=()=>{setLoc(k,el.value);cb&&cb()};cb&&cb()}
 
 /* ---------- scan handling ---------- */
 const res=$('#result');let busy=false;
@@ -355,12 +400,14 @@ function feedback(ok){try{navigator.vibrate&&navigator.vibrate(ok?60:[60,60,60])
 const where=(mode,loc,to,from)=>mode==='MOVE'?`${esc(from?locName(from):'?')} → ${esc(locName(to))}`:`@ ${esc(locName(loc))}`;
 
 function handle(raw){
-  const r=parseCode(raw),mode=S.mode,loc=$('#loc').value,to=$('#to').value;
+  const r=parseCode(raw),mode=S.mode,loc=S.loc,to=S.to;
   if(r.type==='cfg'){feedback(true);S.cfg={url:r.url,token:r.token,name:S.cfg.name||'',role:S.cfg.role==='admin'?'admin':r.role};ls.set('pro.cfg',S.cfg);renderRole();tab('set');$('#setMsg').innerHTML='<div class="msg ok">Setup QR read. Type your name below and tap Save &amp; sync.</div>';sf.name.focus();return}
   if(r.type==='loc'){if(!LOCS().includes(r.loc)){feedback(false);return show(`<div class="msg err">Unknown location ${esc(r.loc)}</div>`)}
     if(mode==='OUT'){feedback(true);return show(`<div class="msg warn">In OUT you don't need a location: scan the box itself.</div>`)}
-    (mode==='MOVE'?$('#to'):$('#loc')).value=r.loc;saveLoc();feedback(true);const lh=`<div class="msg ok">${mode==='MOVE'?'Move to':'Location'}: ${esc(locName(r.loc))}</div>`;toast(true,lh);return show(lh)}
-  if(r.type==='lot')return lotCard(r,mode,loc,to);
+    const lk=mode==='MOVE'?'to':'loc';setLoc(lk,r.loc);feedback(true);
+    const el=$(lk==='to'?'#cTo':'#cLoc');if(el){el.value=r.loc;el.onchange&&el.onchange();return toast(true,(mode==='MOVE'?'Move to':'Location')+': '+locName(r.loc))}
+    const lh=`<div class="msg ok">${mode==='MOVE'?'Move to':'Location'}: ${esc(locName(r.loc))}</div>`;toast(true,lh);return show(lh)}
+  if(r.type==='lot')return lotCard(r,mode);
   if(r.type==='sscc'){feedback(false);return show(`<div class="msg warn">That's the shipping code. Aim at the product barcode.</div>`)}
   if(r.type==='frag'){feedback(false);return show(`<div class="msg warn">This barcode has only part of the data. Scan the barcode with the product code, or put a PRO ID label on this box.</div>`)}
   if(r.type==='unknown'){feedback(false);return show(`<div class="msg err">Not a product barcode or PRO label.<br><span class="small">${esc(raw)}</span></div>`)}
@@ -380,20 +427,22 @@ function receiveCard(r,loc,raw){
   const pk=picker('rp',sel,s=>{sel=s;draw()});
   function draw(){
     const pack=sel&&isPack(sel),pkg=sel?packKg(sel):null;
-    show(`<div class="label"><div class="small">New box · ${esc(r.label)} → IN ${esc(locName(loc))}${B?` · <b>${esc(B.batch_id)}</b>${B.ref?' · '+esc(B.ref):''}`:''}</div><h3>${sel?esc(skuName(sel)):'<span style="color:var(--out)">Choose product</span>'}</h3><div class="small">${esc(sel)}</div>
+    show(`<div class="label"><div class="small">New box · ${esc(r.label)} → IN${B?` · <b>${esc(B.batch_id)}</b>${B.ref?' · '+esc(B.ref):''}`:''}</div><h3>${sel?esc(skuName(sel)):'<span style="color:var(--out)">Choose product</span>'}</h3><div class="small">${esc(sel)}</div>
       ${sel?'<button type="button" id="rChg" style="margin-top:6px;min-height:36px;padding:4px 10px">Change product</button>':''}${pk.html}
       <div class="kv" style="margin-top:10px">
       ${pack?`<label>Packs in box<input id="rPk" type="number" inputmode="numeric" min="1" required></label><label>Kg per pack<input id="rPkg" type="number" inputmode="decimal" step="0.001" value="${pkg??''}"></label>`
             :`<label>Weight (kg)<input id="rKg" type="number" inputmode="decimal" step="0.01" min="0.01" required value="${B&&B.kg_per_box?B.kg_per_box:''}"></label>`}
       <label>Production date<input id="rProd" type="date" value="${esc(pre.prod)}"></label><label>Expiry date<input id="rExp" type="date" value="${esc(pre.exp)}"></label>
       <label>Lot / batch<input id="rLot" value="${esc(pre.lot)}"></label></div>
-      <div class="row" style="margin-top:12px"><button type="button" class="pri cta" id="rOk" ${sel?'':'disabled'}>Confirm IN</button><button type="button" id="rX">Cancel</button></div>
+      ${locSel('cLoc','loc','Location (KR rack / level, or CR)')}
+      <div class="row" style="margin-top:12px"><button type="button" class="pri cta" id="rOk" disabled>Confirm IN</button><button type="button" id="rX">Cancel</button></div>
       <button type="button" id="rLink" style="margin-top:8px;width:100%">This box is already in stock (no label yet)</button></div>`);
     pk.bind();if(!sel)pk.open();else($('#rKg')||$('#rPk')).focus();
     $('#rChg')&&($('#rChg').onclick=()=>pk.open());
+    bindLoc('cLoc','loc',()=>{const l=$('#cLoc').value;$('#rOk').disabled=!sel||!l;$('#rOk').textContent=!sel?'Choose product first':l?'Confirm IN @ '+locName(l):'Choose location first'});
     $('#rX').onclick=()=>done();
-    $('#rLink').onclick=()=>linkCard(r,loc);
-    $('#rOk').onclick=()=>{
+    $('#rLink').onclick=()=>{const l=$('#cLoc').value;if(!l){$('#cLoc').focus();return toast(false,'Choose the location where this box is now')}linkCard(r,l)};
+    $('#rOk').onclick=()=>{const loc=$('#cLoc').value;if(!sel||!loc)return $('#cLoc').focus();
       const prod=$('#rProd').value,exp=$('#rExp').value,lot=$('#rLot').value.trim();let kg=null,packs=null;
       if(pack){packs=+$('#rPk').value;const k=+$('#rPkg').value;if(!(packs>0))return $('#rPk').focus();kg=k>0?Math.round(packs*k*1000)/1000:null}
       else{kg=+$('#rKg').value;if(!(kg>0))return $('#rKg').focus()}
@@ -427,13 +476,13 @@ function existingCard(r,b,mode,loc,to){
     ${mode==='OUT'?`${destHtml()}<div class="row" style="margin-top:12px"><button type="button" class="pri cta" id="eAll">OUT whole box</button><button type="button" id="ePart">Part only</button><button type="button" id="eX">Cancel</button></div>
       <div id="partF" hidden style="margin-top:10px"><label>${unit==='packs'?'Packs taken out':'Kg taken out'}<input id="eQty" type="number" inputmode="decimal" step="${unit==='packs'?1:0.01}" min="0"></label>
       <label style="margin-top:8px">Reason (optional)<input id="eNote" placeholder="e.g. sample, cutting"></label><button type="button" class="pri" id="ePOk" style="margin-top:10px;width:100%">Confirm part OUT</button></div>`
-     :`<div class="row" style="margin-top:12px"><button type="button" class="pri cta" id="eMv">Confirm MOVE ${where('MOVE',loc,to,b.loc)}</button><button type="button" id="eX">Cancel</button></div>`}</div>`);
+     :`${locSel('cTo','to','Move to (KR rack / level, or CR)')}<div class="row" style="margin-top:12px"><button type="button" class="pri cta" id="eMv" disabled>Confirm MOVE</button><button type="button" id="eX">Cancel</button></div>`}</div>`);
   $('#eX').onclick=()=>done();
   const base0={kind:'box',key:b.key,gtin:b.gtin||'',sku:b.sku||skuOf(b.gtin),serial:b.serial||r.label||'',lot:b.lot||''};
-  if(mode==='MOVE'){if(b.loc===to){$('#eMv').disabled=true;$('#eMv').textContent='Already in '+locName(to)}
-    $('#eMv').onclick=()=>{addMove({...base0,mode:'MOVE',loc:b.loc,to});feedback(true);renderAll();done(`<div class="msg ok">Moved ${esc(boxName(b))} ${where('MOVE',loc,to,b.loc)}</div>`)};return}
+  if(mode==='MOVE'){bindLoc('cTo','to',()=>{const t=$('#cTo').value,e=$('#eMv');e.disabled=!t||t===b.loc;e.textContent=!t?'Choose where it goes':t===b.loc?'Already in '+locName(t):'Confirm MOVE → '+locName(t)});
+    $('#eMv').onclick=()=>{const to=$('#cTo').value;if(!to||to===b.loc)return;addMove({...base0,mode:'MOVE',loc:b.loc,to});feedback(true);renderAll();done(`<div class="msg ok">Moved ${esc(boxName(b))} ${where('MOVE',b.loc,to,b.loc)}</div>`)};return}
   bindDest(()=>{$('#eAll').disabled=!destOk();$('#ePart').disabled=!destOk();$('#ePOk')&&($('#ePOk').disabled=!destOk())});
-  $('#eAll').onclick=()=>{if(!destOk())return;addMove({...base0,mode:'OUT',loc:b.loc,kg:b.kg,packs:b.packs,...destFields()});feedback(true);renderAll();done(`<div class="msg ok">OUT → ${esc(dest.d)} · ${esc(boxName(b))} · ${qtyTxt(b)} from ${esc(locName(b.loc))}</div>`)};
+  $('#eAll').onclick=()=>{if(!destOk())return;addMove({...base0,mode:'OUT',loc:b.loc,kg:b.kg,packs:b.packs,...destFields()});feedback(true);renderAll();done(`<div class="msg ok">OUT → ${esc(destTxt())} · ${esc(boxName(b))} · ${qtyTxt(b)} from ${esc(locName(b.loc))}</div>`)};
   $('#ePart').onclick=()=>{$('#partF').hidden=false;$('#eQty').focus()};
   $('#ePOk').onclick=()=>{const q=+$('#eQty').value,have=unit==='packs'?b.packs:b.kg;if(!(q>0))return $('#eQty').focus();
     if(have!=null&&q>have+1e-9){$('#eQty').setCustomValidity(`Only ${unit==='packs'?have+' packs':fmtKg(have)+' kg'} in this box`);$('#eQty').reportValidity();return}
@@ -441,7 +490,7 @@ function existingCard(r,b,mode,loc,to){
     if(unit==='packs'){m.packs=q;const pk=packKg(m.sku);if(pk)m.kg=Math.round(q*pk*1000)/1000}else m.kg=q;
     addMove(m);feedback(true);renderAll();
     const left=unit==='packs'?b.packs-q:Math.round((b.kg-q)*100)/100;
-    done(`<div class="msg ok">Part OUT → ${esc(dest.d)} · ${esc(boxName(b))} · ${unit==='packs'?q+' packs':fmtKg(q)+' kg'} taken · ${left>0?(unit==='packs'?left+' packs':fmtKg(left)+' kg')+' left in box':'box now empty'}</div>`)};
+    done(`<div class="msg ok">Part OUT → ${esc(destTxt())} · ${esc(boxName(b))} · ${unit==='packs'?q+' packs':fmtKg(q)+' kg'} taken · ${left>0?(unit==='packs'?left+' packs':fmtKg(left)+' kg')+' left in box':'box now empty'}</div>`)};
   $('#eQty').oninput=()=>$('#eQty').setCustomValidity('');
 }
 
@@ -449,32 +498,41 @@ function existingCard(r,b,mode,loc,to){
 function gs1NewCard(r,mode,loc,to,raw){
   const key=boxKey(r);let sel=skuOf(r.gtin);const mapped=sel;busy=true;feedback(true);
   const warn=(mode!=='IN'?'This box was not recorded as in stock. ':'')+(r.serial?'':'No serial on this barcode; duplicates matched by lot + weight.');
-  const pk=picker('gp',sel,s=>{sel=s;$('#gName').textContent=skuName(s);$('#gSku').textContent=s+(s!==mapped?' · changed':'');$('#gOk').disabled=false;$('#gChg').hidden=false;$('#gOk').focus()});
+  const lf=()=>mode==='IN'?$('#cLoc').value:mode==='MOVE'?$('#cTo').value:'-';
+  const upd=()=>{const l=lf(),b=$('#gOk');b.disabled=!sel||!l||(mode==='OUT'&&!destOk());b.textContent=!sel?'Choose product first':!l?'Choose location first':`Confirm ${mode}${mode==='IN'?' @ '+locName(l):mode==='MOVE'?' → '+locName(l):''}`};
+  const pk=picker('gp',sel,s=>{sel=s;$('#gName').textContent=skuName(s);$('#gSku').textContent=s+(s!==mapped?' · changed':'');$('#gChg').hidden=false;upd();$('#gOk').focus()});
   show(`<div class="label"><div class="small">PRO product</div><h3 id="gName">${sel?esc(skuName(sel)||prodMap()[r.gtin]||sel):'<span style="color:var(--out)">Not linked yet: choose below</span>'}</h3><div class="small" id="gSku">${esc(sel)}</div>
     <div class="kv" style="margin-top:8px"><div><span>Net weight</span><b>${r.kg!=null?fmtKg(r.kg)+' kg':'–'}</b></div><div><span>Pack / prod.</span><b>${fmtD(r.prod)}</b></div>
     <div><span>Expiry</span><b>${fmtD(r.exp)}</b></div><div><span>${r.serial?'Serial':'Lot'}</span><b>${esc(r.serial||r.lot||'–')}</b></div><div><span>GTIN</span><b style="font-size:14px">${esc(r.gtin)}</b></div></div>
-    ${pk.html}${warn?`<div class="msg warn">${esc(warn)}</div>`:''}${mode==='OUT'?destHtml():''}
-    <div class="row" style="margin-top:12px"><button type="button" class="pri cta" id="gOk" ${sel?'':'disabled'}>Confirm ${mode}${mode==='MOVE'?' → '+esc(locName(to)):mode==='IN'?' @ '+esc(locName(loc)):''}</button><button type="button" id="gChg" ${sel?'':'hidden'}>Change product</button><button type="button" id="gX">Cancel</button></div></div>`);
+    ${pk.html}${warn?`<div class="msg warn">${esc(warn)}</div>`:''}${mode==='OUT'?destHtml():mode==='IN'?locSel('cLoc','loc','Location (KR rack / level, or CR)'):locSel('cTo','to','Move to (KR rack / level, or CR)')}
+    <div class="row" style="margin-top:12px"><button type="button" class="pri cta" id="gOk" disabled>Confirm ${mode}</button><button type="button" id="gChg" ${sel?'':'hidden'}>Change product</button><button type="button" id="gX">Cancel</button></div></div>`);
   pk.bind();if(!sel)pk.open();else $('#gOk').focus();
   $('#gX').onclick=()=>done();$('#gChg').onclick=()=>pk.open();
-  if(mode==='OUT')bindDest(()=>{$('#gOk').disabled=!sel||!destOk()});
-  $('#gOk').onclick=()=>{if(!sel||(mode==='OUT'&&!destOk()))return;
+  if(mode==='OUT')bindDest(upd);else bindLoc(mode==='IN'?'cLoc':'cTo',mode==='IN'?'loc':'to',upd);
+  $('#gOk').onclick=()=>{const l=lf();if(!sel||!l||(mode==='OUT'&&!destOk()))return;const loc=mode==='IN'?l:'',to=mode==='MOVE'?l:'';
     if(sel!==mapped){S.pq.push({gtin:r.gtin,sku:sel});ls.set('pro.pq',S.pq);const P0=S.master.products.find(x=>String(x.gtin)===String(r.gtin));if(P0){P0.sku=sel;P0.name=skuName(sel)}else S.master.products.push({gtin:r.gtin,sku:sel,name:skuName(sel)});ls.set('pro.master',S.master)}
     addMove({mode,kind:'box',key,loc:mode==='IN'?loc:'',to:mode==='MOVE'?to:'',gtin:r.gtin,sku:sel,kg:r.kg??null,prod:r.prod,exp:r.exp,serial:r.serial||'',lot:r.lot||'',raw:String(raw).replace(/\x1d/g,'|').slice(0,200),...(mode==='OUT'?destFields():{})});
-    feedback(true);renderAll();done(`<div class="msg ok">Saved: ${mode} · ${esc(skuName(sel))} · ${r.kg!=null?fmtKg(r.kg)+' kg':''} ${mode==='MOVE'?'→ '+esc(locName(to)):mode==='OUT'?'→ '+esc(dest.d):'@ '+esc(locName(loc))}${sel!==mapped?'<br><span class="small">Product link for this barcode updated for next time.</span>':''}</div>`)};
+    feedback(true);renderAll();done(`<div class="msg ok">Saved: ${mode} · ${esc(skuName(sel))} · ${r.kg!=null?fmtKg(r.kg)+' kg':''} ${mode==='MOVE'?'→ '+esc(locName(to)):mode==='OUT'?'→ '+esc(destTxt()):'@ '+esc(locName(loc))}${sel!==mapped?'<br><span class="small">Product link for this barcode updated for next time.</span>':''}</div>`)};
 }
 
 /* batch cards (optional, batch-level items) */
-function lotCard(r,mode,loc,to){/* loc may change for OUT */const L=lotMap()[r.id];if(!L){feedback(false);return show(`<div class="msg err">Batch ${esc(r.id)} not found. Add it to the Lots tab and sync.</div>`)}
+function lotCard(r,mode){const L=lotMap()[r.id];if(!L){feedback(false);return show(`<div class="msg err">Batch ${esc(r.id)} not found. Add it to the Lots tab and sync.</div>`)}
   const lq=compute().lotq,here=[...lq].filter(([k,n])=>k.startsWith(r.id+'|')&&n>0).map(([k,n])=>[k.split('|')[1],n]);
-  if(mode==='OUT'){if(!here.length){feedback(false);return show(`<div class="msg err">${esc(lotName(L))}: no boxes of this batch recorded in stock.</div>`)}loc=here.some(x=>x[0]===loc)?loc:here[0][0]}
-  const have=lq.get(r.id+'|'+loc)||0;busy=true;feedback(true);
-  show(`<div class="label"><h3>${esc(lotName(L))}</h3><div class="kv"><div><span>Batch</span><b>${esc(L.batch)}</b></div><div><span>Kg / box</span><b>${fmtKg(+L.kg_per_box)}</b></div><div><span>Now here</span><b>${have} boxes</b></div></div>
-    ${mode==='OUT'&&here.length>1?`<label style="margin-top:8px">Take from<select id="qLoc">${here.map(([c,n])=>`<option value="${esc(c)}" ${c===loc?'selected':''}>${esc(locName(c))} · ${n} boxes</option>`).join('')}</select></label>`:''}
-    ${mode==='OUT'?destHtml():''}<div class="row" style="margin-top:10px"><label style="flex:1 1 120px">Boxes<input id="qty" type="number" min="1" inputmode="numeric" value="1"></label><button class="pri cta" id="qOk">Save ${mode}</button><button type="button" id="qX">Cancel</button></div></div>`);
-  $('#qty').select();$('#qX').onclick=()=>done();
-  if(mode==='OUT')bindDest(()=>{$('#qOk').disabled=!destOk()});
-  $('#qOk').onclick=()=>{if($('#qLoc'))loc=$('#qLoc').value;const n=+$('#qty').value;if(!(n>0)||(mode==='OUT'&&!destOk()))return;addMove({mode,kind:'lot',key:r.id,loc,to:mode==='MOVE'?to:'',boxes:n,...(mode==='OUT'?destFields():{})});renderAll();done(`<div class="msg ok">Saved: ${mode} ${n} × ${esc(lotName(L))}</div>`)}}
+  if(mode!=='IN'&&!here.length){feedback(false);return show(`<div class="msg err">${esc(lotName(L))}: no boxes of this batch recorded in stock.</div>`)}
+  busy=true;feedback(true);
+  show(`<div class="label"><h3>${esc(lotName(L))}</h3><div class="kv"><div><span>Batch</span><b>${esc(L.batch)}</b></div><div><span>Kg / box</span><b>${fmtKg(+L.kg_per_box)}</b></div><div><span>In stock</span><b>${here.reduce((a,x)=>a+x[1],0)} boxes</b></div></div>
+    ${mode!=='IN'?`<label style="margin-top:8px">Take from<select id="qLoc">${here.map(([c,n])=>`<option value="${esc(c)}">${esc(locName(c))} · ${n} boxes</option>`).join('')}</select></label>`:''}
+    ${mode==='OUT'?destHtml():mode==='IN'?locSel('cLoc','loc','Location (KR rack / level, or CR)'):locSel('cTo','to','Move to (KR rack / level, or CR)')}
+    <div class="row" style="margin-top:10px"><label style="flex:1 1 120px">Boxes<input id="qty" type="number" min="1" inputmode="numeric" value="1"></label><button class="pri cta" id="qOk" disabled>Save ${mode}</button><button type="button" id="qX">Cancel</button></div></div>`);
+  const lf=()=>mode==='IN'?$('#cLoc').value:mode==='MOVE'?$('#cTo').value:'-';
+  const upd=()=>{const l=lf(),f=$('#qLoc')?.value;$('#qOk').disabled=!l||(mode==='OUT'&&!destOk())||(mode==='MOVE'&&l===f);$('#qOk').textContent=!l?'Choose location first':mode==='MOVE'&&l===f?'Already there':`Save ${mode}${mode==='IN'?' @ '+locName(l):mode==='MOVE'?' → '+locName(l):''}`};
+  $('#qLoc')&&($('#qLoc').onchange=upd);
+  if(mode==='OUT')bindDest(upd);else bindLoc(mode==='IN'?'cLoc':'cTo',mode==='IN'?'loc':'to',upd);
+  $('#qty').select();$('#qX').onclick=()=>done();$('#qty').oninput=()=>$('#qty').setCustomValidity('');
+  $('#qOk').onclick=()=>{const n=+$('#qty').value,from=$('#qLoc')?.value||'',l=lf();if(!(n>0)||!l||(mode==='OUT'&&!destOk()))return;
+    if(mode!=='IN'){const av=(here.find(x=>x[0]===from)||[0,0])[1];if(n>av){$('#qty').setCustomValidity(`Only ${av} boxes there`);$('#qty').reportValidity();return}}
+    addMove({mode,kind:'lot',key:r.id,loc:mode==='IN'?l:from,to:mode==='MOVE'?l:'',boxes:n,...(mode==='OUT'?destFields():{})});renderAll();
+    done(`<div class="msg ok">Saved: ${mode} ${n} × ${esc(lotName(L))} ${mode==='IN'?'@ '+esc(locName(l)):mode==='MOVE'?esc(locName(from))+' → '+esc(locName(l)):'→ '+esc(destTxt())}</div>`)}}
 
 $('#scanForm').onsubmit=e=>{e.preventDefault();const v=$('#code').value;$('#code').value='';if(v.trim())handle(v)};
 $('#undo').onclick=()=>{const m=S.session[0];if(!m)return;const i=S.queue.findIndex(q=>q.id===m.id);
@@ -534,15 +592,15 @@ $('#photo').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f
   try{const t=await readAny(f);t?handle(t):show('<div class="msg err">No barcode found in the photo. Get closer and avoid glare.</div>')}catch{show('<div class="msg err">Reader not loaded yet. Try again in a moment.</div>')}};
 
 /* ---------- locations, mode, tabs ---------- */
-function fillLocs(){const L=S.master.locations||[],racks=[...new Set(L.map(l=>l.rack||'Other'))];
-  const o=racks.map(r=>`<optgroup label="${r==='Other'?'Other':'Rack '+esc(r)}">${L.filter(l=>(l.rack||'Other')===r).map(l=>`<option value="${esc(l.code)}">${esc(locName(l.code))}</option>`).join('')}</optgroup>`).join('');
-  const a=$('#loc').value||ls.get('pro.loc',''),b=$('#to').value||ls.get('pro.to','');
-  $('#loc').innerHTML=o||'<option value="">Sync first</option>';$('#to').innerHTML=o;if(a&&LOCS().includes(a))$('#loc').value=a;if(b&&LOCS().includes(b))$('#to').value=b;
-  $('#lblRack').innerHTML='<option value="">All racks</option>'+racks.filter(r=>r!=='Other').map(r=>`<option>${esc(r)}</option>`).join('')}
-function saveLoc(){ls.set('pro.loc',$('#loc').value);ls.set('pro.to',$('#to').value)}
-$('#loc').onchange=$('#to').onchange=saveLoc;
-$('#mode').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.mode=b.dataset.m;document.querySelectorAll('#mode button').forEach(x=>x.setAttribute('aria-pressed',x===b));$('#toWrap').hidden=S.mode!=='MOVE';$('#locWrap').hidden=S.mode==='OUT';$('#outHint').hidden=S.mode!=='OUT';$('#locLbl').textContent=S.mode==='MOVE'?'From (batch cards only)':'Location';renderRcv()};
-function tab(t){document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-selected',x.dataset.t===t));document.querySelectorAll('main>section').forEach(s=>s.hidden=s.id!=='v-'+t);if(t!=='scan'&&camOn)stopCam();renderAll()}
+function fillLocs(){const L=S.master.locations||[],racks=[...new Set(L.filter(l=>l.rack).map(l=>String(l.rack)))].sort();
+  const opt=l=>`<option value="${esc(l.code)}">${esc(locName(l.code))}</option>`;
+  const cr=L.filter(l=>String(l.code)==='CR'),oth=L.filter(l=>!l.rack&&String(l.code)!=='CR');
+  LOCOPTS=(cr.length?`<optgroup label="CR · Cold Room (whole room)">${cr.map(opt).join('')}</optgroup>`:'')+racks.map(r=>`<optgroup label="KR · Rack ${esc(r)}">${L.filter(l=>String(l.rack)===r).map(opt).join('')}</optgroup>`).join('')+(oth.length?`<optgroup label="Other">${oth.map(opt).join('')}</optgroup>`:'');
+  $('#lblRack').innerHTML='<option value="">All racks</option>'+(cr.length?'<option value="CR">CR · Cold Room</option>':'')+racks.map(r=>`<option>${esc(r)}</option>`).join('')}
+function renderModeHint(){$('#modeHint').innerHTML=S.mode==='IN'?'Scan the box. Choose the location next to <b>Confirm IN</b>.':S.mode==='OUT'?'Scan the box: its location is taken from stock. Choose the destination before confirming.':'Scan the box, then choose where it goes (a KR rack or <b>CR</b>) next to <b>Confirm MOVE</b>.'}
+$('#mode').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.mode=b.dataset.m;document.querySelectorAll('#mode button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderModeHint();renderRcv()};
+renderModeHint();
+function tab(t){document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-selected',x.dataset.t===t));document.querySelectorAll('main>section').forEach(s=>s.hidden=s.id!=='v-'+t);if(t!=='scan'&&camOn)stopCam();renderAll();if(t==='set')loadAccess()}
 document.querySelector('nav').onclick=e=>{const b=e.target.closest('button');if(b)tab(b.dataset.t)};
 
 /* ---------- cold room: layout overview -> rack view ---------- */
@@ -558,23 +616,25 @@ function renderRoom(){
   const racks={};L.forEach(l=>{if(!l.rack)return;const r=String(l.rack),s=+l.stack;(racks[r]=racks[r]||{});(racks[r][s]=racks[r][s]||[]).push(String(l.code))});
   const sum=codes=>codes.reduce((a,c)=>{const s=st[c];if(s){a.b+=s.boxes;a.k+=s.kg}return a},{b:0,k:0});
   const maxStack=Math.max(1,...Object.values(racks).flatMap(r=>Object.values(r).map(c=>sum(c).k)));
-  const extra=L.filter(l=>!l.rack).map(l=>String(l.code));
+  const extra=L.filter(l=>!l.rack&&String(l.code)!=='CR').map(l=>String(l.code)),hasCR=L.some(l=>String(l.code)==='CR');
   const order=[...ORDER,...Object.keys(racks).filter(r=>!ORDER.includes(r)).sort()];
   if(!view){
     $('#rk').hidden=true;$('#ov').hidden=false;
-    $('#ov').innerHTML=`<div class="plan${q?' dim':''}"><div class="area">AREA CR</div><div class="racks">${order.map(r=>{
+    const cr=sum(['CR']);
+    $('#ov').innerHTML=`<div class="plan${q?' dim':''}"><div class="area">AREA KR · KERANGKENG</div><div class="racks">${order.map(r=>{
       if(r==='|')return'<div class="gate">Gate<br>CR › KR</div>';const R=racks[r];if(!R)return'<div></div>';
       const stacks=Object.keys(R).map(Number).sort((a,b)=>a-b);
       return`<button type="button" class="rack" data-r="${esc(r)}" aria-label="Rack ${esc(r)}"><b>${esc(r)}</b>${stacks.map(s=>{const t=sum(R[s]),hit=R[s].some(has);
         return`<div class="cell${hit?' hit':''}"><i style="height:${Math.round(t.k/maxStack*100)}%"></i><span>${t.b||''}</span></div>`}).join('')}</button>`}).join('')}</div>
-      <div class="kr"><div class="ante">Ante-<br>room 3</div><div class="mid"><b>AREA KR</b><div class="chips">${extra.map(c=>{const t=sum([c]);return`<button type="button" data-l="${esc(c)}" class="${has(c)?'pri':''}">${esc(c)} · ${t.b}</button>`}).join('')}</div></div><div class="ante">Ante-<br>room 4</div></div></div>
+      ${hasCR?`<div class="crA"><b>AREA CR · COLD ROOM</b><button type="button" class="crBtn${has('CR')?' pri':''}" data-l="CR"><i style="width:${Math.min(100,Math.round(cr.k/Math.max(1,tk)*100))}%"></i><span><b>${cr.b}</b> ${cr.b===1?'box':'boxes'} · ${kgShort(cr.k)} · tap to see</span></button></div>`:''}
+      ${extra.length?`<div class="xchips">${extra.map(c=>{const t=sum([c]);return`<button type="button" data-l="${esc(c)}" class="${has(c)?'pri':''}">${esc(c)} · ${t.b}</button>`}).join('')}</div>`:''}</div>
       <p class="small" style="margin:6px 2px 0">Tap a rack to see its stacks and levels. Numbers = boxes; shading = weight.</p>`;
     $('#detail').innerHTML=q?searchList(st,q):'<span class="small">Tap a rack, or search a product to see where it is.</span>';
     return;
   }
   $('#ov').hidden=true;$('#rk').hidden=false;
   if(view.loc){const c=view.loc,t=sum([c]);
-    $('#rk').innerHTML=`<div class="rkhead"><h2>${esc(c)}</h2><button type="button" id="back">← Back to layout</button></div>`;
+    $('#rk').innerHTML=`<div class="rkhead"><div><h2>${esc(locName(c))}</h2><span class="small">${t.b} boxes · ${kgShort(t.k)}</span></div><button type="button" id="back">← Back to layout</button></div>`;
     $('#back').onclick=()=>{view=null;cellSel=null;renderRoom()};$('#detail').innerHTML=levelTable(st,[c]);return}
   const R=racks[view.rack]||{},stacks=Object.keys(R).map(Number).sort((a,b)=>a-b),t=sum(stacks.flatMap(s=>R[s]));
   const maxLv=Math.max(1,...stacks.flatMap(s=>R[s].map(c=>st[c]?.kg||0)));
@@ -619,9 +679,9 @@ function printNow(html,css){$('#print').innerHTML=`<style>@media print{@page{${c
 const pid=n=>'PRO-'+String(n).padStart(6,'0');
 const short=(s,n)=>s.length>n?s.slice(0,n-1)+'…':s;
 function printBoxLabels(ids,paper,b){
-  const name=b?short(b.product||skuName(b.sku)||'',paper==='roll'?44:56):'';
-  const sub=b?[b.batch_id,b.batch_code,b.ref].filter(Boolean).join(' · '):'PT PRO · Cold room';
-  const one=id=>`<div class="idl${paper==='roll'?' roll':''}">${qr(id,4)}<div class="tx">${b?`<em>${esc(name)}</em>`:''}<b>${id}</b><span>${esc(short(sub,40))}</span>${b?`<i>Kg: ${b.kg_per_box?esc(fmtKg(b.kg_per_box)):'________'}</i>`:''}</div></div>`;
+  const name=b?(b.product||skuName(b.sku)||''):'PT PRO · Cold room';
+  const sub=b?[b.batch_id,b.batch_code].filter(Boolean).join(' · '):'Product chosen at scanning';
+  const one=id=>`<div class="idl${paper==='roll'?' roll':''}"><em class="nm">${esc(name)}</em><div class="bd">${qr(id,4)}<div class="tx"><b>${id}</b><span>${esc(sub)}</span>${b&&b.ref?`<span>${esc(b.ref)}</span>`:''}<i>Kg: ${b&&b.kg_per_box?esc(fmtKg(b.kg_per_box)):'_______'}</i></div></div></div>`;
   if(paper==='roll')return printNow(ids.map(one).join(''),'size:50mm 30mm;margin:0');
   const pages=[];for(let i=0;i<ids.length;i+=24)pages.push(ids.slice(i,i+24));
   printNow(pages.map(pg=>`<div class="ida4">${pg.map(one).join('')}</div>`).join(''),'size:A4;margin:0');
@@ -629,14 +689,17 @@ function printBoxLabels(ids,paper,b){
 function printCard(b){printNow(`<div class="bcard">${qr('PROLOT:'+b.batch_id,8)}<div><div class="b">${esc(b.batch_id)}</div><h1>${esc(b.product||skuName(b.sku))}</h1>
   <p>${b.supplier?'Supplier: '+esc(b.supplier)+'<br>':''}${b.batch_code?'Batch: '+esc(b.batch_code)+'<br>':''}${b.ref?'Ref: '+esc(b.ref)+'<br>':''}Prod: ${fmtD(b.prod)} · Exp: ${fmtD(b.exp)}<br>${b.boxes} boxes${b.kg_per_box?' × '+fmtKg(b.kg_per_box)+' kg':''}</p></div></div>`,'size:A4;margin:12mm')}
 let bSku='';
-const bpk=picker('bpi','',s=>{bSku=s;renderBp()});
-function renderBp(){$('#bp').innerHTML=`<div class="small">Product</div><h3 style="margin:2px 0">${bSku?esc(skuName(bSku)):'<span style="color:var(--out)">Choose product</span>'}</h3>${bSku?'<button type="button" id="bChg" style="min-height:34px;padding:4px 10px">Change product</button>':''}${bpk.html}`;
-  bpk.bind();if(!bSku)$('#bpi').hidden=false;$('#bChg')&&($('#bChg').onclick=()=>bpk.open())}
+const bpk=picker('bpi','',s=>{bSku=s;renderBp();$('#bPicked').scrollIntoView({block:'nearest'})});
+function renderBp(){const it=itemOf(bSku);
+  $('#bp').innerHTML=bSku?`<div class="picked" id="bPicked"><span class="pk">✓ PRODUCT SELECTED</span><b style="font-size:18px;line-height:1.25">${esc(skuName(bSku))}</b><span class="small">${esc(bSku)}${it?.unit?' · '+esc(it.unit):''}</span><button type="button" id="bChg" style="justify-self:start;min-height:36px;padding:4px 12px;margin-top:4px">Change product</button></div>${bpk.html}`
+    :`<div class="small"><b>Product</b> (required)</div>${bpk.html}`;
+  bpk.bind();$('#bpi').hidden=!!bSku;$('#bChg')&&($('#bChg').onclick=()=>bpk.open())}
 $('#bType').onchange=()=>$('#bPaperW').hidden=$('#bType').value!=='labels';
 $('#bReview').onclick=()=>{
   const b={sku:bSku,supplier:$('#bSup').value.trim(),batch_code:$('#bCode').value.trim(),ref:$('#bRef').value.trim(),prod:$('#bProd').value,exp:$('#bExp').value,
     boxes:Math.round(+$('#bBoxes').value||0),kg_per_box:+$('#bKg').value||'',type:$('#bType').value,by:S.cfg.name||''};
   if(!b.sku)return $('#bMsg').innerHTML='<div class="msg err">Choose the product first.</div>';
+  if(!bSupC.ok())return $('#bMsg').innerHTML='<div class="msg err">Pick the supplier from the list (Supplier Master), or leave it empty.</div>',$('#bSup').focus();
   if(!(b.boxes>0))return $('#bMsg').innerHTML='<div class="msg err">Type the number of boxes.</div>',$('#bBoxes').focus();
   if(b.boxes>2000)return $('#bMsg').innerHTML='<div class="msg err">Maximum 2,000 boxes per batch.</div>';
   const paper=$('#bPaper').value,sheets=Math.ceil(b.boxes/24);
@@ -652,7 +715,7 @@ $('#bReview').onclick=()=>{
     const B=r.batch;(S.master.batches=S.master.batches||[]).push(B);if(B.type==='card')S.master.lots.push({id:B.batch_id,brand:B.supplier,code:B.batch_code,product:B.product,batch:B.batch_code,prod_date:B.prod,exp_date:B.exp,kg_per_box:B.kg_per_box,sku:B.sku,sku_name:B.product});
     ls.set('pro.master',S.master);renderBatches();
     $('#bMsg').innerHTML=`<div class="msg ok">Saved ${esc(B.batch_id)}${B.from?` · labels ${pid(B.from)} to ${pid(B.to)}`:''}. Opening print…</div>`;
-    ['bSup','bCode','bRef','bProd','bExp','bBoxes','bKg'].forEach(i=>$('#'+i).value='');
+    ['bCode','bRef','bProd','bExp','bBoxes','bKg'].forEach(i=>$('#'+i).value='');bSupC.clear();bSku='';renderBp();
     if(B.type==='labels'){const ids=[];for(let i=B.from;i<=B.to;i++)ids.push(pid(i));printBoxLabels(ids,paper,B)}else printCard(B);
   };
 };
@@ -677,9 +740,10 @@ $('#printIds').onclick=()=>{if(!canLabel())return;const n=Math.min(2000,Math.max
   $('#idOk').onclick=async()=>{if(!S.cfg.url||!navigator.onLine)return $('#idMsg').innerHTML='<div class="msg err">Needs signal.</div>';$('#idOk').disabled=true;
     let r;try{r=await post({reserve:n})}catch(e){return $('#idMsg').innerHTML=`<div class="msg err">Could not reserve: ${esc(e.message)}</div>`}
     const ids=[];for(let i=r.from;i<=r.to;i++)ids.push(pid(i));$('#idMsg').innerHTML=`<div class="msg ok">Blank labels ${ids[0]} to ${ids[ids.length-1]}. Opening print…</div>`;printBoxLabels(ids,paper,null)}};
-$('#printLocs').onclick=()=>{const r=$('#lblRack').value,L=(S.master.locations||[]).filter(l=>r?l.rack===r:true);
-  printNow(`<div class="g">${L.map(l=>`<div class="l">${qr('PROLOC:'+l.code,5)}<div><div class="b">${esc(base(l.code))}</div><div class="lv">${esc((LVN[l.level]||'').toUpperCase())}</div><div class="c">PROLOC:${esc(l.code)}</div></div></div>`).join('')}</div>`,'size:A4;margin:10mm')};
+$('#printLocs').onclick=()=>{const r=$('#lblRack').value,L=(S.master.locations||[]).filter(l=>r==='CR'?String(l.code)==='CR':r?l.rack===r:true);
+  printNow(`<div class="g">${L.map(l=>`<div class="l">${qr('PROLOC:'+l.code,5)}<div><div class="b">${esc(base(l.code))}</div><div class="lv">${esc(String(l.code)==='CR'?'COLD ROOM':(LVN[l.level]||'').toUpperCase())}</div><div class="c">PROLOC:${esc(l.code)}</div></div></div>`).join('')}</div>`,'size:A4;margin:10mm')};
 renderBp();
+const bSupC=combo($('#bSup'),supList,{optional:true}),tSupC=combo($('#tSup'),supList);
 
 /* ---------- tally sheet ---------- */
 const today=()=>{const d=new Date();return`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
@@ -709,7 +773,7 @@ function renderTally(){if(!$('#tallyCard'))return;
   renderTallyHist()}
 function renderTallyHist(){const T=[...(S.master.tallies||[])].reverse().slice(0,15);
   $('#tHist').innerHTML=T.length?T.map(t=>`<div class="bl"><div><b>${esc(t.tally_id)}</b> · ${esc(t.nomor||'(no nomor)')}<div class="small">${esc(t.supplier)} · ${tgl(t.tanggal)} · ${t.boxes} boxes · ${fmtKg(t.kg)} kg</div></div><button type="button" data-tr="${esc(t.tally_id)}">Reprint</button></div>`).join(''):'<p class="small">No tallies printed yet.</p>'}
-$('#tSrc').onchange=$('#tDate').onchange=$('#tBatch').onchange=()=>{if($('#tSrc').value==='date')$('#tTgl').value=$('#tDate').value;else{const b=(S.master.batches||[]).find(x=>x.batch_id===$('#tBatch').value);if(b&&b.supplier&&!$('#tSup').value)$('#tSup').value=b.supplier}renderTally()};
+$('#tSrc').onchange=$('#tDate').onchange=$('#tBatch').onchange=()=>{if($('#tSrc').value==='date')$('#tTgl').value=$('#tDate').value;else{const b=(S.master.batches||[]).find(x=>x.batch_id===$('#tBatch').value);if(b&&b.supplier&&!$('#tSup').value)tSupC.set(b.supplier)}renderTally()};
 $('#goTally').onclick=()=>{tab('labels');$('#tSrc').value='date';$('#tDate').value=today();$('#tTgl').value=today();renderTally();$('#tallyCard').scrollIntoView()};
 function printTally(G,f){
   const f2=n=>(+n).toFixed(2);let no=0,grand=0;const rows=[];
@@ -734,6 +798,7 @@ $('#tPrint').onclick=async()=>{
   const v=id=>$('#'+id).value.trim(),boxes=G.reduce((a,g)=>a+g.kg.length,0),kg=Math.round(G.reduce((a,g)=>a+g.kg.reduce((x,y)=>x+y,0),0)*100)/100;
   const f={nomor:v('tNo'),no_sj:v('tSJ'),supplier:v('tSup'),dari:v('tDari'),untuk:v('tUntuk'),tanggal:$('#tTgl').value};
   if(!f.nomor)return $('#tMsg').innerHTML='<div class="msg err">Fill in Nomor first.</div>',$('#tNo').focus();
+  if(!f.supplier||!tSupC.ok())return $('#tMsg').innerHTML='<div class="msg err">Pick the supplier from the list (Supplier Master).</div>',$('#tSup').focus();
   $('#tPrint').disabled=true;$('#tMsg').innerHTML='<div class="msg">Saving tally…</div>';
   let r;try{r=await post({tally:{...f,boxes,kg,by:S.cfg.name||'',move_ids:[...new Set(G.flatMap(g=>g.ids))]}})}catch(e){$('#tPrint').disabled=false;return $('#tMsg').innerHTML=`<div class="msg err">Not printed: ${esc(e.message)}</div>`}
   (S.master.tallies=S.master.tallies||[]).push({tally_id:r.tally_id,created:'',...f,boxes,kg,move_ids:[...new Set(G.flatMap(g=>g.ids))]});ls.set('pro.master',S.master);
@@ -754,6 +819,7 @@ function renderRole(){const a=isAdmin(),con=!!(S.cfg.url&&S.cfg.token);
   sf.url.value=a||!con?S.cfg.url||'':'';sf.token.value=a||!con?S.cfg.token||'':'';sf.name.value=S.cfg.name||'';
   sf.url.required=sf.token.required=!con||a;
   $('#roleInfo').innerHTML=!con?'Admin: type the URL and token. Staff: tap <b>Scan setup QR</b> below and scan the admin phone.':a?'This phone is the <b>admin</b> phone: it can print labels and show the setup QR.':
+    S.cfg.personal?`Logged in as <b>${esc(S.cfg.name)}</b> with a personal login: <b>${S.cfg.role==='sub'?'sub-admin':'staff'}</b>${S.cfg.role==='sub'?' (scan, labels, tally)':' (scan)'}. <button`:
     `This is a <b>${S.cfg.role==='sub'?'sub-admin':'staff'}</b> phone, connected by the admin${S.cfg.role==='sub'?': it can print labels':''}. <button type="button" id="becomeAdmin" style="min-height:32px;padding:2px 10px;font-size:13px">Admin login</button>`;
   $('#becomeAdmin')&&($('#becomeAdmin').onclick=()=>{$('#adminFields').hidden=false;sf.url.value=S.cfg.url;sf.token.value='';sf.token.required=true;sf.token.focus();$('#roleInfo').textContent='Type the token to unlock admin on this phone.'});
   $('#cfgQr').innerHTML=''}
@@ -771,11 +837,40 @@ $('#showCfg').onclick=()=>{const b=$('#cfgQr');if(!isAdmin())return;if(b.innerHT
   if(!S.cfg.url||!S.cfg.token){b.innerHTML='<div class="msg warn">Connect this phone first.</div>';return}
   const rl=$('#cfgRole').value;b.innerHTML=`<div style="background:#fff;padding:10px;display:inline-block;border-radius:8px">${qr('PROCFG:'+JSON.stringify({u:S.cfg.url,t:S.cfg.token,r:rl}),5)}</div><div class="small"><b>${rl==='sub'?'Sub-admin':'Staff'}</b> setup QR. Tap Show setup QR again to hide it.</div>`};
 $('#cfgRole').onchange=()=>{$('#cfgQr').innerHTML=''};
-function renderInfo(){$('#info').innerHTML=`<b>App version: v15 · 28 Nov</b><br>Waiting to sync: ${S.queue.length} scans, ${S.pq.length} product links<br>Products: ${(S.master.items||[]).length} SKUs · Locations: ${LOCS().length} · Movements: ${S.server.length}<br>${'serviceWorker' in navigator?'Offline mode: ready':'Offline mode not supported in this browser'}`}
+/* personal login links (admin) */
+const b64u=x=>btoa(unescape(encodeURIComponent(x))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const ub64u=x=>decodeURIComponent(escape(atob(x.replace(/-/g,'+').replace(/_/g,'/'))));
+function renderAccess(list){$('#acList').innerHTML=list.length?'<div class="small"><b>Personal logins</b></div>'+[...list].reverse().map(a=>`<div class="bl"><div><b>${esc(a.name||'(no name)')}</b> · ${a.role==='sub'?'Sub-admin':'Staff'}<div class="small">${a.status==='active'?'✓ logged in'+(a.claimed?' '+esc(a.claimed):''):a.status==='pending'?'link not used yet':'switched off'} · created ${esc(a.created)}</div></div>${a.status!=='revoked'?`<button type="button" data-rv="${esc(a.id)}">Switch off</button>`:''}</div>`).join(''):'<p class="small">No personal logins yet.</p>'}
+async function loadAccess(){if(!isAdmin()||!S.cfg.url||!navigator.onLine)return;try{const r=await post({listAccess:1});renderAccess(r.access||[])}catch(e){$('#acList').innerHTML=`<p class="small">Could not load the list (${esc(e.message)}). Is the Apps Script updated to v4?</p>`}}
+$('#acMake').onclick=async()=>{const name=$('#acName').value.trim(),role=$('#acRole').value;if(!name)return $('#acName').focus();
+  if(!S.cfg.url||!navigator.onLine)return $('#acOut').innerHTML='<div class="msg err">Needs signal.</div>';
+  $('#acMake').disabled=true;let r;try{r=await post({issueAccess:{name,role,by:S.cfg.name||''}})}catch(e){$('#acMake').disabled=false;return $('#acOut').innerHTML=`<div class="msg err">Not created: ${esc(e.message)}</div>`}
+  $('#acMake').disabled=false;$('#acName').value='';
+  const link=location.origin+location.pathname+'#join='+b64u(JSON.stringify({u:S.cfg.url,i:r.invite}));
+  $('#acOut').innerHTML=`<div class="msg ok">Login link for <b>${esc(name)}</b> (${role==='sub'?'sub-admin':'staff'}). Send it to them privately. It works <b>once</b>, within 7 days.
+    <input id="acLink" readonly value="${esc(link)}" style="margin-top:8px;font-size:13px">
+    <div class="row" style="margin-top:8px"><button type="button" class="pri" id="acCopy">Copy link</button><a class="btnl" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent('PRO Cold Room login for '+name+' (open on your computer or phone, works once): '+link)}">Send by WhatsApp</a><button type="button" id="acQr">QR</button></div><div id="acQrBox" style="margin-top:8px"></div></div>`;
+  $('#acCopy').onclick=()=>{(navigator.clipboard?navigator.clipboard.writeText(link):Promise.reject()).then(()=>toast(true,'Link copied')).catch(()=>{$('#acLink').select();document.execCommand&&document.execCommand('copy')})};
+  $('#acQr').onclick=()=>{const q=$('#acQrBox');q.innerHTML=q.innerHTML?'':`<div style="background:#fff;padding:10px;display:inline-block;border-radius:8px">${qr(link,3)}</div><div class="small">Scan with the phone camera to open the link.</div>`};
+  loadAccess()};
+$('#acList').onclick=async e=>{const x=e.target.closest('[data-rv]'),y=e.target.closest('[data-rvok]');
+  if(x){const row=x.closest('.bl');if(row.querySelector('.cf'))return;row.insertAdjacentHTML('beforeend',`<div class="cf msg warn" style="flex-basis:100%">Switch off this login? That device stops syncing right away. <button type="button" class="pri" data-rvok="${esc(x.dataset.rv)}" style="min-height:36px;padding:4px 12px">Yes, switch off</button></div>`);return}
+  if(y){y.disabled=true;try{const r=await post({revokeAccess:y.dataset.rvok});renderAccess(r.access||[]);toast(true,'Login switched off')}catch(err){toast(false,'Not done: '+err.message)}}};
+async function join(code){tab('set');let j;try{j=JSON.parse(ub64u(code));if(!j.u||!j.i)throw 0}catch{return $('#setMsg').innerHTML='<div class="msg err">This login link is damaged. Ask the admin to send it again.</div>'}
+  if(isAdmin()&&S.cfg.token){$('#setMsg').innerHTML=`<div class="msg warn">This device is already the <b>admin</b> device. Open the link on the other person's computer or phone instead.<div class="row" style="margin-top:8px"><button type="button" id="jGo">Use the link on this device anyway</button></div></div>`;$('#jGo').onclick=()=>doJoin(j);return}
+  doJoin(j)}
+async function doJoin(j){$('#setMsg').innerHTML='<div class="msg">Logging in…</div>';
+  try{const r=await(await fetch(j.u,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({claim:j.i})})).json();if(!r.ok)throw new Error(r.error||'rejected');
+    S.cfg={url:j.u,token:r.token,name:r.name||S.cfg.name||'',role:r.role,personal:true};ls.set('pro.cfg',S.cfg);S.err='';renderRole();
+    $('#setMsg').innerHTML=`<div class="msg ok">Logged in as <b>${esc(S.cfg.name)}</b>. Downloading data…</div>`;await trySync();
+    $('#setMsg').innerHTML=S.err?`<div class="msg err">Logged in, but the first download failed: ${esc(S.err)}. It retries automatically.</div>`:`<div class="msg ok">Logged in as <b>${esc(S.cfg.name)}</b> (${r.role==='sub'?'sub-admin: scan, labels and tally':'staff: scan'}). Ready.</div>`}
+  catch(e){$('#setMsg').innerHTML=`<div class="msg err">Login failed: ${esc(e.message==='Failed to fetch'?'no connection':e.message)}</div>`}}
+function renderInfo(){$('#info').innerHTML=`<b>App version: v16 · 30 Nov</b><br>Waiting to sync: ${S.queue.length} scans, ${S.pq.length} product links<br>Products: ${(S.master.items||[]).length} SKUs · Locations: ${LOCS().length} · Movements: ${S.server.length}<br>${'serviceWorker' in navigator?'Offline mode: ready':'Offline mode not supported in this browser'}`}
 
 function renderAll(){renderRoom();renderLog();renderBatches();renderTally();renderRecent();renderInfo();renderSync();renderRcv()}
 fillLocs();renderAll();
-if(!S.cfg.url)tab('set');else trySync();
+const JN=location.hash.match(/^#join=([\w-]+)/);
+if(JN){history.replaceState(null,'',location.pathname+location.search);join(JN[1])}else if(!S.cfg.url)tab('set');else trySync();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 }
 </script>
